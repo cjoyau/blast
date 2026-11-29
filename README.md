@@ -69,6 +69,8 @@ All commands are run from the root of the project, from a terminal:
 | `npm run test:coverage`   | Run Vitest unit tests with v8 code coverage       |
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check`  |
 | `npm run astro -- --help` | Get help using the Astro CLI                      |
+| `npm run changelog`       | Generate changelog based on git commit history    |
+
 
 ## <img src="public/logo.svg" width="24" height="24" align="top" /> Project Structure
 
