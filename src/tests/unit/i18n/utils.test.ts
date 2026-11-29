@@ -7,6 +7,8 @@ import {
   locales,
   ogLocales,
   prefixDefaultLocale,
+  getNextLocale,
+  getDateFormatter,
 } from '@i18n/utils';
 
 const base = import.meta.env.BASE_URL;
@@ -88,6 +90,24 @@ describe('i18n utils', () => {
         const frLen = ((fr as any)[key] as unknown[]).length;
         expect(frLen, `Array key "${key}": fr has ${frLen} items but en has ${enLen}`).toBe(enLen);
       }
+    });
+  });
+
+  describe('getNextLocale', () => {
+    it('cycles to the next locale and wraps at the end', () => {
+      expect(getNextLocale('en')).toBe('fr');
+      expect(getNextLocale('fr')).toBe('en');
+      expect(getNextLocale(undefined)).toBe('fr');
+    });
+  });
+
+  describe('getDateFormatter', () => {
+    it('formats dates for French and English locales', () => {
+      const date = new Date('2026-11-23T12:00:00Z');
+
+      expect(getDateFormatter('fr').format(date)).toBe('23 novembre 2026');
+      expect(getDateFormatter('en').format(date)).toBe('November 23, 2026');
+      expect(getDateFormatter(undefined).format(date)).toBe('November 23, 2026');
     });
   });
 

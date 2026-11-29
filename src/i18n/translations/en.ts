@@ -79,6 +79,16 @@ export const en: Translation = {
       ],
     ],
   },
+  blog: {
+    description: 'Ideas and practical guidance for building better digital products.',
+    title: 'Blog · Blast',
+    titleSuffix: ' · Blast',
+    heading: 'From the team',
+    intro: 'Notes on product strategy, design and the craft of building useful digital experiences.',
+    readArticle: 'Read article',
+    published: 'Published on',
+    back: 'Back to blog',
+  },
   contact: {
     description: 'Contact our team to learn more about how we can help you.',
     title: 'Contact · Blast',
@@ -208,6 +218,7 @@ export const en: Translation = {
     company: 'Company',
     regulatory: 'Regulatory',
     links: {
+      blog: 'Blog',
       home: 'Home',
       about: 'About',
       pricing: 'Pricing',
@@ -229,6 +240,7 @@ export const en: Translation = {
     about: 'About',
     pricing: 'Pricing',
     contact: 'Contact',
+    blog: 'Blog',
     description: '<strong>Blast</strong> is a production-ready theme specially designed for Business, Marketing, SaaS and Startup websites.',
   },
   pricing: {

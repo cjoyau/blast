@@ -79,6 +79,16 @@ export const fr: Translation = {
       ],
     ],
   },
+  blog: {
+    description: 'Idées et conseils pratiques pour créer de meilleurs produits numériques.',
+    title: 'Blog · Blast',
+    titleSuffix: ' · Blast',
+    heading: 'Les notes de l’équipe',
+    intro: 'Réflexions sur la stratégie produit, la conception et la fabrication d’expériences numériques utiles.',
+    readArticle: 'Lire l’article',
+    published: 'Publié le',
+    back: 'Retour au blog',
+  },
   contact: {
     description: 'Contactez notre équipe pour en savoir plus sur la façon dont nous pouvons vous aider.',
     title: 'Contact · Blast',
@@ -208,6 +218,7 @@ export const fr: Translation = {
     company: 'Société',
     regulatory: 'Réglementaire',
     links: {
+      blog: 'Blog',
       home: 'Accueil',
       about: 'A propos',
       pricing: 'Tarifs',
@@ -229,6 +240,7 @@ export const fr: Translation = {
     about: 'A propos',
     pricing: 'Tarifs',
     contact: 'Contact',
+    blog: 'Blog',
     description: '<strong>Blast</strong> est un thème prêt à l’emploi conçu spécialement pour les sites web de business, marketing, SaaS et startups.',
   },
   pricing: {
