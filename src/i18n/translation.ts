@@ -42,6 +42,16 @@ export interface Translation {
       }>
     >;
   };
+  blog: {
+    description: string;
+    title: string;
+    titleSuffix: string;
+    heading: string;
+    intro: string;
+    readArticle: string;
+    published: string;
+    back: string;
+  };
   contact: {
     description: string;
     title: string;
@@ -128,6 +138,7 @@ export interface Translation {
     company: string;
     regulatory: string;
     links: {
+      blog: string;
       home: string;
       about: string;
       pricing: string;
@@ -149,6 +160,7 @@ export interface Translation {
     about: string;
     pricing: string;
     contact: string;
+    blog: string;
     description: string;
   };
   pricing: {

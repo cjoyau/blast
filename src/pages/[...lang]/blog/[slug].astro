@@ -1,0 +1,85 @@
+---
+import '@styles/blog.css';
+import Layout from '@layouts/Layout.astro';
+import ArrowRightDoubleIcon from '@assets/icons/arrow-right-double-line.svg';
+import { getCollection, render } from 'astro:content';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+import { getLabels, locales, defaultLocale, prefixDefaultLocale, getNextLocale, getDateFormatter } from '@i18n/utils';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return locales.flatMap((locale) =>
+    posts
+      .filter((post) => post.id.startsWith(`${locale}/`))
+      .map((post) => ({
+        params: {
+          lang: locale === defaultLocale && !prefixDefaultLocale ? undefined : locale,
+          slug: post.id.slice(post.id.indexOf('/') + 1),
+        },
+        props: { post },
+      }))
+  );
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+
+const labels = getLabels(Astro.currentLocale, 'blog');
+const currentLocale = Astro.currentLocale || defaultLocale;
+const nextLocale = getNextLocale(currentLocale);
+
+const posts = await getCollection('blog');
+const translatedPost = posts.find(
+  (candidate) => candidate.id.startsWith(`${nextLocale}/`) && candidate.data.translationKey === post.data.translationKey
+);
+const translatedSlug = translatedPost ? translatedPost.id.slice(translatedPost.id.indexOf('/') + 1) : 'blog';
+const nextLocaleUrl = getRelativeLocaleUrl(nextLocale, translatedPost ? `/blog/${translatedSlug}` : '/blog');
+
+const alternateUrls = Object.fromEntries(
+  locales.map((locale) => {
+    const localizedPost = posts.find(
+      (candidate) => candidate.id.startsWith(`${locale}/`) && candidate.data.translationKey === post.data.translationKey
+    );
+    if (!localizedPost) {
+      return [locale, getRelativeLocaleUrl(locale, '/blog')];
+    }
+    const localizedSlug = localizedPost.id.slice(localizedPost.id.indexOf('/') + 1);
+    return [locale, getRelativeLocaleUrl(locale, `/blog/${localizedSlug}`)];
+  })
+);
+
+const dateFormatter = getDateFormatter(currentLocale);
+---
+
+<Layout
+  description={post.data.description}
+  title={`${post.data.title}${labels.titleSuffix}`}
+  nextLocaleUrl={nextLocaleUrl}
+  alternateUrls={alternateUrls}
+>
+  <article class="py-16 sm:py-20">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <a class="text-link mb-10" href={getRelativeLocaleUrl(currentLocale, '/blog')}>
+        <ArrowRightDoubleIcon class="text-bright h-6 w-6 inline-block rotate-180 align-middle" aria-hidden="true" />
+        {labels.back}
+      </a>
+
+      <header class="mb-12 border-b pb-10 border-subtle">
+        <p class="text-bright mb-4 sm:mb-6 font-medium">{post.data.category}</p>
+        <h1 class="mb-6 text-4xl font-medium tracking-tight sm:text-5xl">{post.data.title}</h1>
+        <p class="text-muted mb-6 text-lg sm:text-xl">{post.data.description}</p>
+        <div class="text-muted flex flex-wrap gap-x-4 text-sm">
+          <span>{post.data.author}</span>
+          <span aria-hidden="true">·</span>
+          <time datetime={post.data.pubDate.toISOString()}>
+            {labels.published} {dateFormatter.format(post.data.pubDate)}
+          </time>
+        </div>
+      </header>
+
+      <div class="blog">
+        <Content />
+      </div>
+    </div>
+  </article>
+</Layout>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" fill="none" viewBox="0 100 1200 500">
+  <rect y="100" width="1200" height="500" rx="32" fill="#F7F9FC"/>
+  <path stroke="#74D4FF" stroke-linecap="round" stroke-width="8" d="M325 338h175m200 0h175"/>
+  <circle cx="600" cy="338" r="42" fill="#0069A8"/>
+  <path stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" d="m585 338 10 10 20-22"/>
+  <rect x="95" y="188" width="230" height="300" rx="24" fill="#fff" stroke="#DCE4ED" stroke-width="4"/>
+  <circle cx="210" cy="265" r="42" fill="#DCE4ED"/>
+  <path stroke="#0069A8" stroke-linecap="round" stroke-width="8" d="M145 350h130m-130 40h95"/>
+  <rect x="500" y="188" width="200" height="300" rx="24" fill="#fff" stroke="#DCE4ED" stroke-width="4"/>
+  <path stroke="#0069A8" stroke-linecap="round" stroke-width="8" d="M545 260h110m-110 40h70m-70 40h110m-110 40h80"/>
+  <rect x="875" y="188" width="230" height="300" rx="24" fill="#fff" stroke="#DCE4ED" stroke-width="4"/>
+  <path fill="#74D4FF" d="M935 400V330h40v70zm65 0V285h40v115z"/>
+  <path stroke="#0069A8" stroke-linecap="round" stroke-width="8" d="M925 425h130"/>
+  <text x="210" y="535" fill="#024A70" font-family="Arial, sans-serif" font-size="24" font-weight="600" text-anchor="middle">Problème utilisateur</text>
+  <text x="600" y="535" fill="#024A70" font-family="Arial, sans-serif" font-size="24" font-weight="600" text-anchor="middle">Produit utile</text>
+  <text x="990" y="535" fill="#024A70" font-family="Arial, sans-serif" font-size="24" font-weight="600" text-anchor="middle">Résultat mesuré</text>
+</svg>

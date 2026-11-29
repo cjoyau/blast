@@ -5,13 +5,17 @@ import EqualIcon from '@assets/icons/equal-line.svg';
 import MoonIcon from '@assets/icons/moon-clear-line.svg';
 import SunIcon from '@assets/icons/sun-line.svg';
 import { getRelativeLocaleUrl } from 'astro:i18n';
-import { getLabels, defaultLocale, locales, getRelativePath } from '@i18n/utils';
+import { getLabels, defaultLocale, getNextLocale, getRelativePath } from '@i18n/utils';
 
+interface Props {
+  nextLocaleUrl?: string;
+}
+
+const { nextLocaleUrl } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const labels = getLabels(Astro.currentLocale, 'layoutHeader');
 const currentLocale = Astro.currentLocale || defaultLocale;
-const currentLocaleIndex = locales.indexOf(currentLocale);
-const targetLocale = locales[(currentLocaleIndex + 1) % locales.length];
+const nextLocale = getNextLocale(currentLocale);
 const relativePath = getRelativePath(Astro.url.pathname, currentLocale);
 
 const links = [
@@ -35,6 +39,11 @@ const links = [
     name: labels.contact,
     href: getRelativeLocaleUrl(currentLocale, '/contact'),
   },
+  {
+    ref: '05',
+    name: labels.blog,
+    href: getRelativeLocaleUrl(currentLocale, '/blog'),
+  },
 ];
 ---
 
@@ -52,13 +61,13 @@ const links = [
     <div class="-mr-2 flex items-center space-x-2 sm:space-x-3">
       <!-- Language switch -->
       <a
-        href={getRelativeLocaleUrl(targetLocale, relativePath)}
+        href={nextLocaleUrl || getRelativeLocaleUrl(nextLocale, relativePath)}
         class="header-action font-medium"
         x-data
-        @click={`$store.language.setLang('${targetLocale}')`}
+        @click={`$store.language.setLang('${nextLocale}')`}
       >
         <span class="sr-only">{labels.toggleLanguage}</span>
-        {targetLocale.toUpperCase()}
+        {nextLocale.toUpperCase()}
       </a>
 
       <!-- Toggle theme mode -->
@@ -94,7 +103,7 @@ const links = [
     x-collapse
     x-collapse.duration.500ms
   >
-    <div class="grid grid-cols-1 gap-16 pt-6 pb-24 lg:grid-cols-2 lg:pt-12">
+    <div class="grid grid-cols-1 gap-16 pt-4 pb-8 lg:grid-cols-2 lg:pt-8 lg:pb-16">
       <div class="bg-surface hidden items-center justify-center rounded-3xl px-6 py-8 lg:flex">
         <p class="text-muted max-w-sm text-xl leading-loose italic" set:html={labels.description} />
       </div>
@@ -103,7 +112,7 @@ const links = [
       <nav class="divide-subtle flex flex-col gap-1 divide-y">
         {links.map((link) => <a
           href={link.href}
-          class="group inline-flex py-6 text-3xl font-medium tracking-tight transition focus-visible:outline-hidden sm:py-8 sm:text-4xl"
+          class="group inline-flex py-6 text-3xl font-medium tracking-tight transition focus-visible:outline-hidden sm:text-4xl"
           aria-current={Astro.url.pathname === link.href ? 'page' : undefined}
         >
           <div class="group-focus-outline flex flex-1 items-center justify-between rounded-3xl">

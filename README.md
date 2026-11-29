@@ -14,8 +14,8 @@ Production-ready theme specially designed for Business, Marketing, SaaS and Star
 ## <img src="public/logo.svg" width="24" height="24" align="top" /> Key Features
 
 - **Built with Astro 7, Tailwind CSS v4 &amp; Alpine.js**
-- **7+ Pages**
-- **17+ Sections**
+- **10+ Pages**
+- **20+ Sections**
 - **Fully Responsive**
 - **Fast &amp; Performant**
 - **Multi-language** support
@@ -23,6 +23,8 @@ Production-ready theme specially designed for Business, Marketing, SaaS and Star
 - **Clean &amp; Modern Design**
 - Super Lightweight
 - Client Router
+- Content Collections
+- **Blog** with MarkDown and Prism syntax highlighting
 - **Static site generation** (SSG) optimized
 - **Content Security Policy** (CSP) enabled by default
 - **Automatic sha256 hashing** of inline scripts and styles
@@ -78,40 +80,44 @@ Inside the project, you’ll see the following folders and files:
 │   ├── 📂 assets/ ②
 │   │   └── 📂 icons/ ③
 │   ├── 📂 components/ ④
-│   ├── 📂 i18n/ ⑤
-│   ├── 📂 layouts/ ⑥
-│   ├── 📂 pages/ ⑦
+│   ├── 📂 content/ ⑤
+│   ├── 📂 i18n/ ⑥
+│   ├── 📂 layouts/ ⑦
+│   ├── 📂 pages/ ⑧
 │   ├── 📂 scripts/
-│   │   └── 📄 entrypoint.ts ⑧
+│   │   └── 📄 entrypoint.ts ⑨
 │   ├── 📂 styles/
-│   │   └── 📄 global.css ⑨
-│   └── 📂 tests/ ⑩
-├── 📂 public/ ⑪
-├── 📄 .prettierrc ⑫
-├── 📄 astro.config.mjs ⑬
+│   │   └── 📄 global.css ⑩
+│   ├── 📂 tests/ ⑪
+│   └── 📄 content.config.ts ⑫
+├── 📂 public/ ⑬
+├── 📄 .prettierrc ⑭
+├── 📄 astro.config.mjs ⑮
 ├── 📄 package-lock.json
-├── 📄 package.json ⑭
+├── 📄 package.json ⑯
 ├── 📄 README.md
-├── 📄 tsconfig.json ⑮
-└── 📄 vitest.config.ts ⑯
+├── 📄 tsconfig.json ⑰
+└── 📄 vitest.config.ts ⑱
 ```
 
 1. Project source code (components, pages, …)
 2. Any processed assets (images, svgs, …)
 3. Remix icons used as SVG components.
 4. Reusable Astro components used to build pages.
-5. Internationalization files that contain the translations of the textual content of the site.
-6. Astro components that define the UI structure shared by one or more pages.
-7. Astro components used to create new pages on your site. Each page is exposed as a route based on its file name.
-8. Alpine.js entrypoint.
-9. Tailwind configuration file. The theme section is where you define your color palette and fonts.
-10. Tests (Vitest unit tests for components, …)
-11. Any static assets (images, fonts, icons, …)
-12. Prettier configuration file.
-13. Astro configuration file.
-14. File used by JavaScript package managers to manage your dependencies. It also defines the scripts that are commonly used to run Astro.
-15. TypeScript configuration file.
-16. Vitest configuration file.
+5. MarkDown content collections (multilingual blog, …)
+6. Internationalization files that contain the translations of the textual content of the site.
+7. Astro components that define the UI structure shared by one or more pages.
+8. Astro components used to create new pages on your site. Each page is exposed as a route based on its file name.
+9. Alpine.js entrypoint.
+10. Tailwind configuration file. The theme section is where you define your color palette and fonts.
+11. Tests (Vitest unit tests for components, …)
+12. Content collections configuration file.
+13. Any static assets (images, fonts, icons, …)
+14. Prettier configuration file.
+15. Astro configuration file.
+16. File used by JavaScript package managers to manage your dependencies. It also defines the scripts that are commonly used to run Astro.
+17. TypeScript configuration file.
+18. Vitest configuration file.
 
 ## <img src="public/logo.svg" width="24" height="24" align="top" /> Deployment
 
