@@ -71,7 +71,6 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro -- --help` | Get help using the Astro CLI                      |
 | `npm run changelog`       | Generate changelog based on git commit history    |
 
-
 ## <img src="public/logo.svg" width="24" height="24" align="top" /> Project Structure
 
 Inside the project, you’ll see the following folders and files:
