@@ -1,0 +1,56 @@
+## 1.0.0 (2026-11-30)
+
+### ✨ Features
+
+* Blast · Blue astro theme ([b55e40c](https://github.com/cjoyau/blast/commit/b55e40cf20b1dc0f51a2fb758e7297c7f22be650))
+* Blog with MarkDown and Prism syntax highlighting ([#48](https://github.com/cjoyau/blast/issues/48)) ([386264c](https://github.com/cjoyau/blast/commit/386264c641f2105f7b4696a93b80c9c14165bf53))
+* Choose your own Form Endpoint ([#39](https://github.com/cjoyau/blast/issues/39)) ([3ab5a85](https://github.com/cjoyau/blast/commit/3ab5a8554ae8d2f714d6e18be015dfdda006287d))
+
+### 🐛 Bug Fixes
+
+* Adjust buttons contrast to improve a11y ([#35](https://github.com/cjoyau/blast/issues/35)) ([53f2fdf](https://github.com/cjoyau/blast/commit/53f2fdf5f2c336cb86ef9c004cb5c45941023d09))
+* Make base path optional ([d0558eb](https://github.com/cjoyau/blast/commit/d0558eb584283d07cd01b5d12cf1b62fca3e5200))
+* Redirect index to preferred language ([#4](https://github.com/cjoyau/blast/issues/4)) ([f165b44](https://github.com/cjoyau/blast/commit/f165b44d7e1e598ebc9e807d9fd570019bdb755b))
+* TypeScript path alias not resolving in Astro config ([7caa3d4](https://github.com/cjoyau/blast/commit/7caa3d45b37af787efc498a8bb48a35fc616b1c2))
+
+### 🔒️ Security
+
+* Remove data URI from CSP directives ([a959e90](https://github.com/cjoyau/blast/commit/a959e90894e436c400cdec08bf8af730fe27df61))
+
+### ♻️ Code Refactoring
+
+* CSS utility for bright text ([#46](https://github.com/cjoyau/blast/issues/46)) ([1440711](https://github.com/cjoyau/blast/commit/14407117de13be02ad4321d79c8632cd959d0ee1))
+* Simplify index redirect logic ([7723d5f](https://github.com/cjoyau/blast/commit/7723d5fae1eb167d34294620d665dc4e144dc414))
+
+### 📝 Documentation
+
+* Add project badges to README ([d058ff3](https://github.com/cjoyau/blast/commit/d058ff3d8d8e988da03e1f5c0b6f585857a02141))
+* Add theme image to Readme ([#38](https://github.com/cjoyau/blast/issues/38)) ([0c93548](https://github.com/cjoyau/blast/commit/0c935489a2c4f709e4188aa657f78354b24fc8e9))
+* Align logo with titles ([7ee4265](https://github.com/cjoyau/blast/commit/7ee426519f1f253b1e7f6e684fec7ce608812a15))
+* Detailed commands in the README ([c2f1936](https://github.com/cjoyau/blast/commit/c2f193653eed7769f1061a14125da63c0040e0f0))
+* Update README headings ([27814da](https://github.com/cjoyau/blast/commit/27814daa2278998f84bdba24e1f38cc995e20f69))
+
+### 🎨 Styles
+
+* Add logo to README heading ([44c00cb](https://github.com/cjoyau/blast/commit/44c00cb2e13755ba34e9ad397b9f55719dfe5c99))
+* Avoid Companies tiles clipping when hovered ([#36](https://github.com/cjoyau/blast/issues/36)) ([f755350](https://github.com/cjoyau/blast/commit/f755350202224abd9ffec8b09a356509b2d46812))
+* Place PricingTable items center ([267cb4f](https://github.com/cjoyau/blast/commit/267cb4f8fe8c050ee74cc5861700c467cf1da1a2))
+* Update prettier config ([#33](https://github.com/cjoyau/blast/issues/33)) ([52766c9](https://github.com/cjoyau/blast/commit/52766c96b52786bdf2acf289c93b10363bcca9b5))
+
+### ✅ Tests
+
+* Use dedicated matcher for null assertions ([c528d49](https://github.com/cjoyau/blast/commit/c528d49dc5e9e8db17abaefe000d30b1847503ae))
+
+### 👷 Continuous Integrations
+
+* Move permission from workflow level to job level ([0848137](https://github.com/cjoyau/blast/commit/0848137bfdaef8073a886b99dd7ffe67bbd1e409))
+* Use full commit SHA for withastro/action ([58c21d9](https://github.com/cjoyau/blast/commit/58c21d9bcbcccf08e0f98bdbe53f1c1d79989d8b))
+
+### 🔧 Chores
+
+* **agents:** Add instructions for AI Agents ([cbdef8d](https://github.com/cjoyau/blast/commit/cbdef8dd663258a0bb69afb401e8a8af4ba5d178))
+* Changelog configuration ([#49](https://github.com/cjoyau/blast/issues/49)) ([e7520cf](https://github.com/cjoyau/blast/commit/e7520cfa2c7466bad42c14f47ad6115d38e59a19))
+* Changelog ignores release commits ([#51](https://github.com/cjoyau/blast/issues/51)) ([edd81eb](https://github.com/cjoyau/blast/commit/edd81eb8ab8610eb4145f4f72e922017010ef309))
+* Make quotes usage consistent ([#47](https://github.com/cjoyau/blast/issues/47)) ([7946f54](https://github.com/cjoyau/blast/commit/7946f5491de658810d50b6b714fa820849d2eb37))
+* Match styleDirective hash with astro updates ([#43](https://github.com/cjoyau/blast/issues/43)) ([e020495](https://github.com/cjoyau/blast/commit/e02049501cb388c2d1c55dd0c38a9cd4e105c1e8))
+* Set up Dependabot ([f144f20](https://github.com/cjoyau/blast/commit/f144f207312f4f8bad3728712b15ece863883027))
