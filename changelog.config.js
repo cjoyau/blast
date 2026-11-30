@@ -1,7 +1,7 @@
 import createPreset from 'conventional-changelog-conventionalcommits';
 
 export default createPreset({
-  ignoreCommits: /^(?:chore|fix)\(deps(?:-dev)?\)!?:/,
+  ignoreCommits: /^(?:chore|fix)\((?:deps(?:-dev)?|release)\)!?:/,
   types: [
     { type: 'feat', section: '✨ Features' },
     { type: 'fix', section: '🐛 Bug Fixes' },
