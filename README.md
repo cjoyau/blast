@@ -69,7 +69,7 @@ All commands are run from the root of the project, from a terminal:
 | `npm run test:coverage`   | Run Vitest unit tests with v8 code coverage       |
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check`  |
 | `npm run astro -- --help` | Get help using the Astro CLI                      |
-| `npm run changelog`       | Generate changelog based on git commit history    |
+| `npm run release`         | Bump version, update changelog and tag release    |
 
 ## <img src="public/logo.svg" width="24" height="24" align="top" /> Project Structure
 
@@ -94,11 +94,12 @@ Inside the project, you’ll see the following folders and files:
 ├── 📂 public/ ⑬
 ├── 📄 .prettierrc ⑭
 ├── 📄 astro.config.mjs ⑮
+├── 📄 changelog.config.js ⑯
 ├── 📄 package-lock.json
-├── 📄 package.json ⑯
+├── 📄 package.json ⑰
 ├── 📄 README.md
-├── 📄 tsconfig.json ⑰
-└── 📄 vitest.config.ts ⑱
+├── 📄 tsconfig.json ⑱
+└── 📄 vitest.config.ts ⑲
 ```
 
 1. Project source code (components, pages, …)
@@ -116,9 +117,10 @@ Inside the project, you’ll see the following folders and files:
 13. Any static assets (images, fonts, icons, …)
 14. Prettier configuration file.
 15. Astro configuration file.
-16. File used by JavaScript package managers to manage your dependencies. It also defines the scripts that are commonly used to run Astro.
-17. TypeScript configuration file.
-18. Vitest configuration file.
+16. Changelog configuration file.
+17. File used by JavaScript package managers to manage your dependencies. It also defines the scripts that are commonly used to run Astro.
+18. TypeScript configuration file.
+19. Vitest configuration file.
 
 ## <img src="public/logo.svg" width="24" height="24" align="top" /> Deployment
 
