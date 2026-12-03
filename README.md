@@ -50,10 +50,12 @@ Before you start, make sure to create a `.env` file in the root of your project 
 ```
 FORM_ENDPOINT=<your-form-endpoint> ①
 TURNSTILE_SITEKEY=<your-sitekey> ②
+GOOGLE_SITE_VERIFICATION=<your-verification-token> ③
 ```
 
 1. Your Form Endpoint. We recommend [Basin](https://usebasin.com/?via=cjoyau) but you’re free to choose another.
 2. Your Cloudflare Turnstile Site Key. You can find it in your Cloudflare dashboard.
+3. Your Google Search Console verification token (optional). Added as a meta tag to the index page.
 
 ### Commands
 

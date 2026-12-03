@@ -28,6 +28,8 @@ jobs:
           FORM_ENDPOINT: 'https://usebasin.com/f/your-form-endpoint'
           # https://developers.cloudflare.com/turnstile/troubleshooting/testing/
           TURNSTILE_SITEKEY: '1x00000000000000000000AA'
+          # Optional; get this from Google Search Console.
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           # PUBLIC_POKEAPI: 'https://pokeapi.co/api/v2' # Use single quotation marks for the variable value. (optional)
 
   deploy:

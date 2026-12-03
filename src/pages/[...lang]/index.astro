@@ -10,11 +10,13 @@ import { getLabels, locales, defaultLocale, prefixDefaultLocale } from '@i18n/ut
 export { getStaticPaths } from '@i18n/utils';
 
 const base = import.meta.env.BASE_URL;
+const googleSiteVerification = import.meta.env.GOOGLE_SITE_VERIFICATION;
 const labels = getLabels(Astro.currentLocale, 'home');
 const currentLocale = Astro.currentLocale || defaultLocale;
 ---
 
 <Layout description={labels.description} title={labels.title}>
+  {googleSiteVerification && <meta slot="head" name="google-site-verification" content={googleSiteVerification} />}
   <script slot="head" is:inline define:vars={{ base, currentLocale, locales, defaultLocale, prefixDefaultLocale }}>
     if (currentLocale === defaultLocale && !prefixDefaultLocale) {
       const preferred = localStorage.getItem('language') || navigator.language.split('-')[0];
