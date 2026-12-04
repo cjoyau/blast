@@ -11,14 +11,11 @@ html:not(.dark) .blog {
   pre[class*='language-'] {
     color: #111b27;
     background: none;
-    font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
     text-align: left;
     white-space: pre;
     word-spacing: normal;
     word-break: normal;
     word-wrap: normal;
-    line-height: 1.5;
-    tab-size: 4;
     hyphens: none;
   }
 
@@ -29,13 +26,6 @@ html:not(.dark) .blog {
     background: #8da1b9;
   }
 
-  /* Code blocks */
-  pre[class*='language-'] {
-    padding: 1em;
-    margin: 0.5em 0;
-    overflow: auto;
-  }
-
   :not(pre) > code[class*='language-'],
   pre[class*='language-'] {
     background: #e3eaf2;
@@ -43,8 +33,6 @@ html:not(.dark) .blog {
 
   /* Inline code */
   :not(pre) > code[class*='language-'] {
-    padding: 0.1em 0.3em;
-    border-radius: 0.3em;
     white-space: normal;
   }
 
