@@ -8,6 +8,7 @@ const dnaBackground = (Alpine: Alpine) => {
     resizeHandler: null as (() => void) | null,
     visibilityObserver: null as IntersectionObserver | null,
     themeObserver: null as MutationObserver | null,
+    themeTimeout: null as ReturnType<typeof setTimeout> | null,
     isVisible: false,
 
     init() {
@@ -39,8 +40,10 @@ const dnaBackground = (Alpine: Alpine) => {
 
       this.themeObserver = new MutationObserver(() => {
         // Need to wait briefly for transition/classes to fully apply
-        setTimeout(() => {
+        if (this.themeTimeout) clearTimeout(this.themeTimeout);
+        this.themeTimeout = setTimeout(() => {
           currentColor = getComputedStyle(canvas).color;
+          this.themeTimeout = null;
         }, 50);
       });
       this.themeObserver.observe(document.documentElement, {
@@ -174,10 +177,12 @@ const dnaBackground = (Alpine: Alpine) => {
       if (this.resizeHandler) window.removeEventListener('resize', this.resizeHandler);
       if (this.visibilityObserver) this.visibilityObserver.disconnect();
       if (this.themeObserver) this.themeObserver.disconnect();
+      if (this.themeTimeout) clearTimeout(this.themeTimeout);
       this.animId = 0;
       this.resizeHandler = null;
       this.visibilityObserver = null;
       this.themeObserver = null;
+      this.themeTimeout = null;
     },
   }));
 };
