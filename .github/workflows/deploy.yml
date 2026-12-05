@@ -25,9 +25,9 @@ jobs:
         #   build-cmd: pnpm run build # The command to run to build your site. Runs the package build script/task by default. (optional)
         env:
           # https://docs.usebasin.com/getting-started/quickstart/#step-2-get-your-form-endpoint
-          FORM_ENDPOINT: 'https://usebasin.com/f/your-form-endpoint'
+          FORM_ENDPOINT: ${{ vars.FORM_ENDPOINT }}
           # https://developers.cloudflare.com/turnstile/troubleshooting/testing/
-          TURNSTILE_SITEKEY: '1x00000000000000000000AA'
+          TURNSTILE_SITEKEY: ${{ vars.TURNSTILE_SITEKEY }}
           # Optional; get this from Google Search Console.
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           # PUBLIC_POKEAPI: 'https://pokeapi.co/api/v2' # Use single quotation marks for the variable value. (optional)
