@@ -1,3 +1,26 @@
+## [1.0.1](https://github.com/cjoyau/blast/compare/v1.0.0...v1.0.1) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* 404 heading contains invalid block elements ([#59](https://github.com/cjoyau/blast/issues/59)) ([7874eeb](https://github.com/cjoyau/blast/commit/7874eeb6b967c11471cea1648ba016d2d00f7427))
+* Theme observer callbacks may outlive DNA background ([#60](https://github.com/cjoyau/blast/issues/60)) ([108d530](https://github.com/cjoyau/blast/commit/108d53038b803d9d96fda8bc0c7798348fced1e7))
+
+### 🎨 Styles
+
+* .prettierignore CHANGELOG.md ([#55](https://github.com/cjoyau/blast/issues/55)) ([6398900](https://github.com/cjoyau/blast/commit/6398900c5e263b4697393a7dc2efe150c8b11d55))
+* Code highlighting with Prism coldark theme ([#57](https://github.com/cjoyau/blast/issues/57)) ([63b15a9](https://github.com/cjoyau/blast/commit/63b15a9553e5861b160dac9801cde68549ca3ebe))
+* Remove redundant styles from coldark theme ([#58](https://github.com/cjoyau/blast/issues/58)) ([e705cc7](https://github.com/cjoyau/blast/commit/e705cc74dcc02ea61da9d9cb8cec4e1588fceb10))
+
+### 👷 Continuous Integrations
+
+* Use repository vars for deployment ([#61](https://github.com/cjoyau/blast/issues/61)) ([eb4756b](https://github.com/cjoyau/blast/commit/eb4756b92f8fbd436f6d8f131b66507c1e919c2e))
+
+### 🔧 Chores
+
+* Match styleDirective hash with astro updates ([#63](https://github.com/cjoyau/blast/issues/63)) ([8d48a87](https://github.com/cjoyau/blast/commit/8d48a870f0ebabad020d9b1d7a8579e6bf125baf))
+* Optional Google site verification meta ([#56](https://github.com/cjoyau/blast/issues/56)) ([92fbbe2](https://github.com/cjoyau/blast/commit/92fbbe2568b61baf3f293180c501ab52fc74db78))
+* Streamline release process ([#54](https://github.com/cjoyau/blast/issues/54)) ([6f1fac4](https://github.com/cjoyau/blast/commit/6f1fac4ff516cf08dd0a1b8a325e518112587b8d))
+
 ## 1.0.0 (2026-11-30)
 
 ### ✨ Features
