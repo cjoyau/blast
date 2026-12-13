@@ -83,9 +83,7 @@ export default defineConfig({
       },
       styleDirective: {
         resources: ["'self'"],
-        hashes: [
-          'sha256-xlcZt/pKaCiIoKe09Gku5WDJyFoDyZ2Ubw2J8BRwMEc=', // All pages
-        ],
+        hashes: [],
       },
       directives: [
         "default-src 'self'",
