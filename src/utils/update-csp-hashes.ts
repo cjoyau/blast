@@ -32,6 +32,8 @@ function extractStylesFromHtmlString(html: string): string[] {
     const content = match[2];
     // Skip external stylesheets (linked via href or similar)
     if (attrs.includes('href=')) continue;
+    // Skip astro-managed styles for fonts (defined in astro.config.mjs)
+    if (content.includes('@font-face')) continue;
     if (content.trim().length > 0) {
       styles.push(content);
     }
@@ -115,7 +117,7 @@ function updateDirectiveHashes(
   const removedHashes = oldHashesMatches.filter((h) => !newHashesMatches.includes(h)).length;
   const changedCount = Math.max(addedHashes, removedHashes);
 
-  const newHashesContent = '\n' + newHashesLines.join('\n') + '\n        ';
+  const newHashesContent = newHashesLines.length > 0 ? '\n' + newHashesLines.join('\n') + '\n        ' : '';
   const updatedConfig = config.replace(directiveRegex, prefix + newHashesContent + suffix);
   const configChanged = config !== updatedConfig;
 
