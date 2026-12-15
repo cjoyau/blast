@@ -76,6 +76,7 @@ export interface Translation {
     error: {
       title: string;
       desc: string;
+      retry: string;
       back: string;
     };
   };

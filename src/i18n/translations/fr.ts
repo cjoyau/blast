@@ -113,6 +113,7 @@ export const fr: Translation = {
     error: {
       title: 'Oops ! L’envoi a échoué.',
       desc: 'Veuillez réessayer plus tard.',
+      retry: 'Réessayer',
       back: 'Retour à l’accueil',
     },
   },
