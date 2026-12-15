@@ -100,11 +100,15 @@ describe('entrypoint', () => {
   });
 
   describe('typewriter data', () => {
+    let originalMatchMedia: any;
+
     beforeEach(() => {
       vi.useFakeTimers();
+      originalMatchMedia = globalThis.matchMedia;
     });
     afterEach(() => {
       vi.useRealTimers();
+      globalThis.matchMedia = originalMatchMedia;
     });
 
     it('increments internal state based on interval', () => {
@@ -115,6 +119,7 @@ describe('entrypoint', () => {
 
       expect(typewriter.i).toBe(0);
       typewriter.start();
+      expect(typewriter.timer).not.toBeNull();
 
       vi.advanceTimersByTime(10);
       expect(typewriter.i).toBe(10);
@@ -124,8 +129,50 @@ describe('entrypoint', () => {
 
       vi.advanceTimersByTime(10);
       expect(typewriter.i).toBe(20); // Stops incrementing
+      expect(typewriter.timer).toBeNull();
+    });
 
+    it('slows down animation when prefers-reduced-motion is reduce', () => {
+      globalThis.matchMedia = vi.fn().mockReturnValue({ matches: true }) as any;
+      entrypoint(mockAlpine as any);
+      const dataCall = mockAlpine.data.mock.calls.find((call: any) => call[0] === 'typewriter');
+      const getTypewriterData = dataCall?.[1];
+      const typewriter = getTypewriterData(10, 20);
+
+      typewriter.start();
       expect(typewriter.timer).not.toBeNull();
+
+      vi.advanceTimersByTime(10);
+      expect(typewriter.i).toBe(0);
+
+      vi.advanceTimersByTime(10);
+      expect(typewriter.i).toBe(10);
+
+      vi.advanceTimersByTime(20);
+      expect(typewriter.i).toBe(20);
+
+      vi.advanceTimersByTime(20);
+      expect(typewriter.i).toBe(20);
+      expect(typewriter.timer).toBeNull();
+    });
+
+    it('clears active timer in destroy()', () => {
+      entrypoint(mockAlpine as any);
+      const dataCall = mockAlpine.data.mock.calls.find((call: any) => call[0] === 'typewriter');
+      const getTypewriterData = dataCall?.[1];
+      const typewriter = getTypewriterData(10, 100);
+
+      typewriter.start();
+      expect(typewriter.timer).not.toBeNull();
+
+      typewriter.destroy();
+      expect(typewriter.timer).toBeNull();
+
+      vi.advanceTimersByTime(50);
+      expect(typewriter.i).toBe(0);
+
+      typewriter.destroy();
+      expect(typewriter.timer).toBeNull();
     });
   });
 

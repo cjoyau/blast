@@ -35,13 +35,22 @@ const entrypoint = (Alpine: Alpine) => {
     interval,
     max,
     start() {
+      const reducedMotion = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+      const delay = reducedMotion ? this.interval * 2 : this.interval;
       this.timer = setInterval(() => {
         if (this.i < this.max) {
           this.i += this.interval;
         } else {
           clearInterval(this.timer!);
+          this.timer = null;
         }
-      }, this.interval);
+      }, delay);
+    },
+    destroy() {
+      if (this.timer !== null) {
+        clearInterval(this.timer);
+        this.timer = null;
+      }
     },
   }));
 

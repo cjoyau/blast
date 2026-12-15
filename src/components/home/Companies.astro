@@ -40,11 +40,11 @@ const getViewBox = (id: string) => {
         class="group flex overflow-hidden py-2 mask-[linear-gradient(to_right,transparent,black_15%,black_85%,transparent)]"
       >
         {[0, 1].map((i) => <div
-          class="animate-marquee flex min-w-full shrink-0 items-center justify-around gap-8 px-4 group-hover:[animation-play-state:paused]"
+          class="animate-marquee flex min-w-full shrink-0 items-center justify-around gap-8 px-4 group-hover:[animation-play-state:paused] motion-reduce:[animation-duration:120s]"
           aria-hidden={i === 1 ? 'true' : undefined}
         >
           {companies.map((company) => <div
-            class="bg-surface flex h-36 w-48 shrink-0 flex-col items-center justify-center gap-4 rounded-3xl p-6 transition-transform hover:scale-105"
+            class="bg-surface flex h-36 w-48 shrink-0 flex-col items-center justify-center gap-4 rounded-3xl p-6 transition-transform hover:scale-105 motion-reduce:duration-600"
           >
             <svg class="text-bright h-12 w-auto max-w-36" viewBox={getViewBox(company.id)} aria-hidden="true">
               <use href={`#icon-${company.id}`} />
