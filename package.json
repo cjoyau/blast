@@ -15,6 +15,7 @@
     "test": "vitest",
     "test:coverage": "vitest run --coverage",
     "astro": "astro",
+    "format": "prettier . --write",
     "version": "conventional-changelog -n ./changelog.config.js && git add CHANGELOG.md",
     "release": "bump=\"$(conventional-recommended-bump -g ./changelog.config.js)\" && if [ -n \"$bump\" ]; then npm version \"$bump\" -m \"chore(release): Release %s\"; else echo \"No version bump recommended; skipping release.\"; fi"
   },
