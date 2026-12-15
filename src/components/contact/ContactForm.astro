@@ -17,7 +17,7 @@ const turnstileSiteKey = import.meta.env.TURNSTILE_SITEKEY;
       <div class="flex flex-col gap-4 sm:gap-6">
         <div class="flex gap-4">
           <QuestionAnswerIcon class="fill-primary-500 h-8 w-8 shrink-0 sm:h-10 sm:w-10" aria-hidden="true" />
-          <h2 class="text-3xl font-medium tracking-tight sm:text-4xl">{labels.title}</h2>
+          <h1 class="text-3xl font-medium tracking-tight sm:text-4xl">{labels.title}</h1>
         </div>
         <p class="text-muted max-w-106 text-lg sm:max-w-118 sm:text-xl">{labels.description}</p>
         <p class="text-muted max-w-106 text-base font-medium italic sm:max-w-118 sm:text-lg">{labels.responseTime}</p>
@@ -104,9 +104,10 @@ const turnstileSiteKey = import.meta.env.TURNSTILE_SITEKEY;
             <h3 class="text-2xl font-medium tracking-tight sm:text-3xl">{labels.error.title}</h3>
             <p class="text-muted text-base sm:text-lg">{labels.error.desc}</p>
           </div>
-          <p>
-            <a href={getRelativeLocaleUrl(currentLocale, '/')} class="btn-primary">{labels.error.back}</a>
-          </p>
+          <div class="flex flex-wrap items-center gap-6">
+            <button type="button" class="btn-primary" @click="retry">{labels.error.retry}</button>
+            <a href={getRelativeLocaleUrl(currentLocale, '/')} class="text-link">{labels.error.back}</a>
+          </div>
         </div>
       </div>
     </div>

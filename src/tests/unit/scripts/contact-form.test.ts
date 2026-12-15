@@ -220,6 +220,18 @@ describe('contactForm data', () => {
     expect(mockTurnstile.reset).toHaveBeenCalledWith('test-widget-id');
   });
 
+  it('retry resets status back to idle', () => {
+    contactFormPlugin(mockAlpine as any);
+    const dataCall = mockAlpine.data.mock.calls.find((call: any) => call[0] === 'contactForm');
+    const getContactFormData = dataCall?.[1];
+    const contactForm = getContactFormData('test-site-key');
+
+    contactForm.status = 'error';
+    contactForm.retry();
+
+    expect(contactForm.status).toBe('idle');
+  });
+
   it('destroy calls turnstile.remove and clears widgetId if widgetId and turnstile are present', () => {
     contactFormPlugin(mockAlpine as any);
     const dataCall = mockAlpine.data.mock.calls.find((call: any) => call[0] === 'contactForm');

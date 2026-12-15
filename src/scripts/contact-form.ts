@@ -54,6 +54,10 @@ const contactForm = (Alpine: Alpine) => {
       }
     },
 
+    retry() {
+      this.status = 'idle';
+    },
+
     async submit() {
       this.status = 'submitting';
 
