@@ -47,7 +47,12 @@ const links = [
 ];
 ---
 
-<header x-data="{ open: false }" class="bg-surface transition">
+<header
+  x-data="{ open: false }"
+  @keydown.escape.window="open = false"
+  @click.outside="open = false"
+  class="bg-surface transition"
+>
   <div class="mx-auto flex max-w-2xl items-center justify-between px-4 py-4 sm:px-6 sm:py-6 lg:max-w-7xl lg:px-8">
     <!-- Brand logo -->
     <div class="flex">
