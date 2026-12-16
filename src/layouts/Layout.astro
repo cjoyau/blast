@@ -30,7 +30,7 @@ const ogImage = await getImage({ src: ogImageSrc });
     <slot name="head" />
     <script is:inline>
       function isDark() {
-        const theme = localStorage.getItem('theme');
+        const theme = localStorage?.getItem('theme');
         return theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches);
       }
       isDark() && document.documentElement.classList.add('dark');

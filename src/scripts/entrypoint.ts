@@ -68,7 +68,7 @@ const entrypoint = (Alpine: Alpine) => {
       } else {
         document.documentElement.classList.remove('dark');
       }
-      localStorage.setItem('theme', this.isDark ? 'dark' : 'light');
+      localStorage?.setItem('theme', this.isDark ? 'dark' : 'light');
     },
   };
 
@@ -84,7 +84,7 @@ const entrypoint = (Alpine: Alpine) => {
 
     setLang(lang: string) {
       this.lang = lang;
-      localStorage.setItem('language', this.lang);
+      localStorage?.setItem('language', this.lang);
     },
   };
 
