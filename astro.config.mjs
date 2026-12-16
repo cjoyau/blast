@@ -77,8 +77,8 @@ export default defineConfig({
       scriptDirective: {
         resources: ["'self'", 'https://challenges.cloudflare.com/'],
         hashes: [
-          'sha256-QdsQr8DYqqAbXiHb2YTZ0RKtdorAfl82xF9ul9WqSOE=', // All pages
-          'sha256-AhGOxzJqJwRvnqrHXGGHOAboYLUDRi5UY2RXZQCouYI=', // index
+          'sha256-DM9XG5j3Cq8vV1FID8Cg7QSl0NKUzjt2nSHp46enKeM=', // All pages
+          'sha256-iXwVWt4uJxG0pMSDmzm7MOH1KBdFoeGAvRSqZV6Jzwo=', // index
         ],
       },
       styleDirective: {
