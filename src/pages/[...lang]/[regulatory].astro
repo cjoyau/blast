@@ -22,7 +22,7 @@ const { page } = Astro.props;
 const { Content } = await render(page);
 ---
 
-<Layout description={page.data.description} title={`${page.data.title} · Blast`}>
+<Layout description={page.data.description} title={page.data.title}>
   <section class="mx-auto max-w-4xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
     <div class="flex flex-col gap-4 pb-16 text-center sm:pb-20">
       <h1 class="text-4xl font-medium tracking-tight sm:text-5xl">{page.data.title}</h1>
