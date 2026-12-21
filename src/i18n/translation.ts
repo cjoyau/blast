@@ -2,7 +2,6 @@ export interface Translation {
   '404': {
     description: string;
     title: string;
-    heading: string;
     message: string;
     back: string;
   };
@@ -198,7 +197,6 @@ export interface Translation {
   styleguide: {
     description: string;
     title: string;
-    heading: string;
     logoDesc: string;
     companyName: string;
     colorsDesc: string;
