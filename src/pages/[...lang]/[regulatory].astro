@@ -1,0 +1,37 @@
+---
+import Layout from '@layouts/Layout.astro';
+import { getCollection, render } from 'astro:content';
+import { defaultLocale, locales, prefixDefaultLocale } from '@i18n/utils';
+
+export async function getStaticPaths() {
+  const pages = await getCollection('regulatory');
+  return locales.flatMap((locale) =>
+    pages
+      .filter((page) => page.id.startsWith(`${locale}/`))
+      .map((page) => ({
+        params: {
+          lang: locale === defaultLocale && !prefixDefaultLocale ? undefined : locale,
+          regulatory: page.id.slice(page.id.indexOf('/') + 1),
+        },
+        props: { page },
+      }))
+  );
+}
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+---
+
+<Layout description={page.data.description} title={`${page.data.title} · Blast`}>
+  <section class="mx-auto max-w-4xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+    <div class="flex flex-col gap-4 pb-16 text-center sm:pb-20">
+      <h1 class="text-4xl font-medium tracking-tight sm:text-5xl">{page.data.title}</h1>
+      <p class="text-muted text-base">{page.data.lastUpdated}</p>
+    </div>
+    <div
+      class="[&_a]:text-link [&_a]:font-bold [&_h2]:mt-12 [&_h2]:mb-6 [&_h2]:text-xl [&_h2]:font-medium sm:[&_h2]:text-2xl [&_h3]:mt-6 [&_h3]:mb-6 [&_h3]:text-lg [&_h3]:font-medium sm:[&_h3]:text-xl [&_p]:mb-4 [&_ul]:mb-4 [&_ul]:ml-6 [&_ul]:list-outside [&_ul]:list-disc [&_ul]:space-y-2"
+    >
+      <Content />
+    </div>
+  </section>
+</Layout>
