@@ -45,7 +45,6 @@ export interface Translation {
   blog: {
     description: string;
     title: string;
-    titleSuffix: string;
     heading: string;
     intro: string;
     readArticle: string;

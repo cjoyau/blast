@@ -3,14 +3,14 @@ import { type Translation } from '../translation';
 export const en: Translation = {
   '404': {
     description: 'Page not found. Please check the URL in the address bar and try again.',
-    title: 'Page not found · Blast',
+    title: 'Page not found',
     heading: 'Page not found',
     message: 'Please check the URL in the address bar and try again.',
     back: 'Back to home',
   },
   about: {
     description: 'Discover our history, our values, our mission and much more. We are a group of people sharing the same values.',
-    title: 'About · Blast',
+    title: 'About',
   },
   aboutHeading: {
     title: 'About',
@@ -81,8 +81,7 @@ export const en: Translation = {
   },
   blog: {
     description: 'Ideas and practical guidance for building better digital products.',
-    title: 'Blog · Blast',
-    titleSuffix: ' · Blast',
+    title: 'Blog',
     heading: 'From the team',
     intro: 'Notes on product strategy, design and the craft of building useful digital experiences.',
     readArticle: 'Read article',
@@ -91,7 +90,7 @@ export const en: Translation = {
   },
   contact: {
     description: 'Contact our team to learn more about how we can help you.',
-    title: 'Contact · Blast',
+    title: 'Contact',
   },
   contactForm: {
     title: 'Let’s talk',
@@ -125,7 +124,7 @@ export const en: Translation = {
   },
   home: {
     description: 'Blast is a production-ready theme specially designed for Business, Marketing, SaaS and Startup websites.',
-    title: 'Blast · Blue astro theme',
+    title: 'Blue astro theme',
   },
   homeAbout: {
     title: 'About',
@@ -246,7 +245,7 @@ export const en: Translation = {
   },
   pricing: {
     description: 'Learn more about our pricing and included services to meet your needs.',
-    title: 'Pricing · Blast',
+    title: 'Pricing',
   },
   pricingCta: {
     title: 'More questions?',
@@ -325,7 +324,7 @@ export const en: Translation = {
   },
   styleguide: {
     description: 'Our style guide presents the visual identity of our website and company.',
-    title: 'Style Guide · Blast',
+    title: 'Style Guide',
     heading: 'Style guide',
     logoDesc: 'Logo',
     companyName: 'Blast',

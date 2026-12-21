@@ -22,6 +22,7 @@ const labels = getLabels(Astro.currentLocale, 'layoutHeader');
 const currentLocale = Astro.currentLocale || defaultLocale;
 const relativePath = getRelativePath(Astro.url.pathname, currentLocale);
 const ogImage = await getImage({ src: ogImageSrc });
+const pageTitle = `${title} · ${labels.companyName}`;
 ---
 
 <!doctype html>
@@ -61,15 +62,15 @@ const ogImage = await getImage({ src: ogImageSrc });
     <meta name="generator" content={Astro.generator} />
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="description" content={description} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Blast" />
+    <meta property="og:site_name" content={labels.companyName} />
     <meta property="og:url" content={Astro.url} />
     <meta property="og:locale" content={ogLocales[currentLocale] || currentLocale} />
     <meta property="og:image" content={new URL(ogImage.src, Astro.site)} />
-    <meta property="og:image:alt" content="Blast" />
-    <title>{title}</title>
+    <meta property="og:image:alt" content={labels.companyName} />
+    <title>{pageTitle}</title>
     <Font cssVariable="--font-inter" preload />
     <ClientRouter />
   </head>

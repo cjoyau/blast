@@ -3,14 +3,14 @@ import { type Translation } from '../translation';
 export const fr: Translation = {
   '404': {
     description: 'Page non trouvée. Veuillez vérifier l’URL dans la barre d’adresse et réessayer.',
-    title: 'Page non trouvée · Blast',
+    title: 'Page non trouvée',
     heading: 'Page non trouvée',
     message: 'Veuillez vérifier l’URL dans la barre d’adresse et réessayer.',
     back: 'Retour à l’accueil',
   },
   about: {
     description: 'Découvrez notre histoire, nos valeurs, notre mission et bien plus encore. Nous sommes un groupe de personnes partageant les mêmes valeurs.',
-    title: 'A propos · Blast',
+    title: 'A propos',
   },
   aboutHeading: {
     title: 'A propos',
@@ -81,8 +81,7 @@ export const fr: Translation = {
   },
   blog: {
     description: 'Idées et conseils pratiques pour créer de meilleurs produits numériques.',
-    title: 'Blog · Blast',
-    titleSuffix: ' · Blast',
+    title: 'Blog',
     heading: 'Les notes de l’équipe',
     intro: 'Réflexions sur la stratégie produit, la conception et la fabrication d’expériences numériques utiles.',
     readArticle: 'Lire l’article',
@@ -91,7 +90,7 @@ export const fr: Translation = {
   },
   contact: {
     description: 'Contactez notre équipe pour en savoir plus sur la façon dont nous pouvons vous aider.',
-    title: 'Contact · Blast',
+    title: 'Contact',
   },
   contactForm: {
     title: 'Discutons ensemble',
@@ -125,7 +124,7 @@ export const fr: Translation = {
   },
   home: {
     description: 'Blast est un thème prêt à l’emploi conçu spécialement pour les sites web de business, marketing, SaaS et startups.',
-    title: 'Blast · Blue astro theme',
+    title: 'Blue astro theme',
   },
   homeAbout: {
     title: 'A propos',
@@ -246,7 +245,7 @@ export const fr: Translation = {
   },
   pricing: {
     description: 'En savoir plus sur nos tarifs et les prestations incluses pour répondre à vos besoins.',
-    title: 'Tarifs · Blast',
+    title: 'Tarifs',
   },
   pricingCta: {
     title: 'Des questions complémentaires ?',
@@ -325,7 +324,7 @@ export const fr: Translation = {
   },
   styleguide: {
     description: 'Notre guide de style présente l’identité visuelle de notre site et notre société.',
-    title: 'Guide de style · Blast',
+    title: 'Guide de style',
     heading: 'Guide de style',
     logoDesc: 'Logo',
     companyName: 'Blast',
