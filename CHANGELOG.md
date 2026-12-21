@@ -1,3 +1,27 @@
+## [1.0.2](https://github.com/cjoyau/blast/compare/v1.0.1...v1.0.2) (2026-12-21)
+
+### 🐛 Bug Fixes
+
+* Add noindex meta for 404 page ([#74](https://github.com/cjoyau/blast/issues/74)) ([467e26e](https://github.com/cjoyau/blast/commit/467e26e3878edb82861bcc9ded1952ef2d74ce71))
+* Exclude astro-managed fonts from computed hashes ([#67](https://github.com/cjoyau/blast/issues/67)) ([995862b](https://github.com/cjoyau/blast/commit/995862b28b6e8205414d07308bcd493e977a559d))
+* Handle unavailable local storage ([#75](https://github.com/cjoyau/blast/issues/75)) ([0b78358](https://github.com/cjoyau/blast/commit/0b78358a0682c3120ff665ce6ce754f5b6e9fb6c))
+* Improve contact form error retry UX ([#69](https://github.com/cjoyau/blast/issues/69)) ([386132a](https://github.com/cjoyau/blast/commit/386132ad120051b812e851869f68d60207b16a37))
+* Improve hero heading a11y for screen readers ([#70](https://github.com/cjoyau/blast/issues/70)) ([2190227](https://github.com/cjoyau/blast/commit/2190227fdf88b8077bdbf5ad3b6ee47fe83a9974))
+* Improve menu dismissal ([#72](https://github.com/cjoyau/blast/issues/72)) ([4ed118c](https://github.com/cjoyau/blast/commit/4ed118c55f0473710acbd2837b2786776f2db656))
+* Respect reduced motion ([#71](https://github.com/cjoyau/blast/issues/71)) ([5352801](https://github.com/cjoyau/blast/commit/5352801158206ea0077c12b1b6ef61d15a6ecba6))
+
+### 🔒️ Security
+
+* Set up security policy ([#66](https://github.com/cjoyau/blast/issues/66)) ([fb7ad18](https://github.com/cjoyau/blast/commit/fb7ad187d8e77bb3ec0d502aeef26550d3d82e44))
+
+### 📝 Documentation
+
+* Document the format command ([#77](https://github.com/cjoyau/blast/issues/77)) ([f20aa09](https://github.com/cjoyau/blast/commit/f20aa09ad8b74c1c45ddf457183fee95525c12e0))
+
+### 🔨 Builds
+
+* Script to format code with prettier ([#73](https://github.com/cjoyau/blast/issues/73)) ([7f04b18](https://github.com/cjoyau/blast/commit/7f04b18fc3b2160618f63c622fc88827616de11a))
+
 ## [1.0.1](https://github.com/cjoyau/blast/compare/v1.0.0...v1.0.1) (2026-12-07)
 
 ### 🐛 Bug Fixes
