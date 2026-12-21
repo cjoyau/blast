@@ -4,7 +4,6 @@ export const en: Translation = {
   '404': {
     description: 'Page not found. Please check the URL in the address bar and try again.',
     title: 'Page not found',
-    heading: 'Page not found',
     message: 'Please check the URL in the address bar and try again.',
     back: 'Back to home',
   },
@@ -324,8 +323,7 @@ export const en: Translation = {
   },
   styleguide: {
     description: 'Our style guide presents the visual identity of our website and company.',
-    title: 'Style Guide',
-    heading: 'Style guide',
+    title: 'Style guide',
     logoDesc: 'Logo',
     companyName: 'Blast',
     colorsDesc: 'Colors',
