@@ -1,6 +1,9 @@
 import { type Translation } from '../translation';
 
-export const en: Translation = {
+export const code = 'en';
+export const intl = 'en-US';
+
+export const labels: Translation = {
   '404': {
     description: 'Page not found. Please check the URL in the address bar and try again.',
     title: 'Page not found',
