@@ -1,21 +1,21 @@
 import { type Translation } from './translation';
-import { en } from './translations/en';
-import { fr } from './translations/fr';
 
-const intlLocales: Record<string, string> = {
-  en: 'en-US',
-  fr: 'fr-FR',
-};
+interface TranslationModule {
+  code: string;
+  intl: string;
+  labels: Translation;
+}
+
+const base = import.meta.env.BASE_URL;
+const modules = import.meta.glob<TranslationModule>('./translations/*.ts', { eager: true });
+const translations = Object.values(modules);
 
 export const defaultLocale = 'en';
 export const prefixDefaultLocale = false;
-export const locales = Object.keys(intlLocales);
+export const locales = translations.map(({ code }) => code);
 export const ogLocales: Record<string, string> = Object.fromEntries(
-  Object.entries(intlLocales).map(([locale, intlLocale]) => [locale, intlLocale.replace('-', '_')])
+  translations.map(({ code, intl }) => [code, intl.replace('-', '_')])
 );
-
-const base = import.meta.env.BASE_URL;
-const translations: Record<string, Translation> = { en, fr };
 
 export function getStaticPaths() {
   return locales.map((lang) => ({
@@ -24,8 +24,10 @@ export function getStaticPaths() {
 }
 
 export function getLabels<K extends keyof Translation>(currentLocale: string | undefined, key: K): Translation[K] {
-  const lang = currentLocale || defaultLocale;
-  return translations[lang]?.[key] || translations[defaultLocale][key];
+  return (
+    translations.find(({ code }) => code === currentLocale)?.labels?.[key] ??
+    translations.find(({ code }) => code === defaultLocale)!.labels[key]
+  );
 }
 
 export function getRelativePath(pathname: string, locale: string): string {
@@ -39,8 +41,8 @@ export function getNextLocale(currentLocale: string | undefined): string {
 }
 
 export function getDateFormatter(currentLocale: string | undefined): Intl.DateTimeFormat {
-  const intlLocale = intlLocales[currentLocale || defaultLocale];
-  return new Intl.DateTimeFormat(intlLocale, {
+  const intl = translations.find(({ code }) => code === (currentLocale || defaultLocale))?.intl;
+  return new Intl.DateTimeFormat(intl, {
     year: 'numeric',
     month: 'long',
     day: 'numeric',

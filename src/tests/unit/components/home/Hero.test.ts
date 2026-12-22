@@ -1,7 +1,7 @@
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { expect, test } from 'vitest';
 import Hero from '@components/home/Hero.astro';
-import { en } from '@i18n/translations/en';
+import { labels as en } from '@i18n/translations/en';
 
 test('Hero renders correctly', async () => {
   const container = await AstroContainer.create();

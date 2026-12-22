@@ -54,8 +54,8 @@ describe('i18n utils', () => {
     });
 
     it('every locale defines all top-level translation keys', async () => {
-      const { en } = await import('@i18n/translations/en');
-      const { fr } = await import('@i18n/translations/fr');
+      const { labels: en } = await import('@i18n/translations/en');
+      const { labels: fr } = await import('@i18n/translations/fr');
 
       const allLocaleTranslations: Record<string, typeof en> = { en, fr };
       const expectedKeys = Object.keys(en) as Array<keyof typeof en>;
@@ -69,7 +69,7 @@ describe('i18n utils', () => {
     });
 
     it('every locale returns a defined value for every top-level key', async () => {
-      const { en } = await import('@i18n/translations/en');
+      const { labels: en } = await import('@i18n/translations/en');
       const expectedKeys = Object.keys(en) as Array<keyof typeof en>;
 
       for (const locale of locales) {
@@ -80,8 +80,8 @@ describe('i18n utils', () => {
     });
 
     it('array fields in translations have consistent length across locales', async () => {
-      const { en } = await import('@i18n/translations/en');
-      const { fr } = await import('@i18n/translations/fr');
+      const { labels: en } = await import('@i18n/translations/en');
+      const { labels: fr } = await import('@i18n/translations/fr');
 
       const arrayKeys = (Object.keys(en) as Array<keyof typeof en>).filter((key) => Array.isArray((en as any)[key]));
 
