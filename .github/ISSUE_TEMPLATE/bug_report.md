@@ -39,4 +39,4 @@ the problem.
 ## Security
 
 Do not include suspected vulnerabilities in a public issue. Report them
-privately as described in [SECURITY.md](../../SECURITY.md).
+privately as described in [SECURITY.md](https://github.com/cjoyau/blast/blob/main/SECURITY.md).
