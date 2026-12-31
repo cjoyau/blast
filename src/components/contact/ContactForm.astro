@@ -90,7 +90,7 @@ const turnstileSiteKey = import.meta.env.TURNSTILE_SITEKEY;
       <div x-show="status === 'success'" x-cloak role="status" aria-live="polite">
         <div class="bg-surface flex flex-col gap-8 rounded-3xl px-6 py-8 sm:gap-10">
           <div class="flex flex-col gap-4 sm:gap-6">
-            <h3 class="text-2xl font-medium tracking-tight sm:text-3xl">{labels.success.title}</h3>
+            <h2 class="text-2xl font-medium tracking-tight sm:text-3xl">{labels.success.title}</h2>
             <p class="text-muted text-base sm:text-lg">{labels.success.desc}</p>
           </div>
           <p>
@@ -101,7 +101,7 @@ const turnstileSiteKey = import.meta.env.TURNSTILE_SITEKEY;
       <div x-show="status === 'error'" x-cloak role="status" aria-live="polite">
         <div class="bg-surface flex flex-col gap-8 rounded-3xl px-6 py-8 sm:gap-10">
           <div class="flex flex-col gap-4 sm:gap-6">
-            <h3 class="text-2xl font-medium tracking-tight sm:text-3xl">{labels.error.title}</h3>
+            <h2 class="text-2xl font-medium tracking-tight sm:text-3xl">{labels.error.title}</h2>
             <p class="text-muted text-base sm:text-lg">{labels.error.desc}</p>
           </div>
           <div class="flex flex-wrap items-center gap-6">
