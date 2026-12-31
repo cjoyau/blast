@@ -72,7 +72,7 @@ The locale is discovered automatically from `src/i18n/translations/*.ts`; do not
 1. Run the targeted i18n test:
 
    ```sh
-   npm test -- --run src/tests/unit/i18n/utils.test.ts
+   npm test -- src/tests/unit/i18n/utils.test.ts
    ```
 
 2. Format only the files changed for the translation:

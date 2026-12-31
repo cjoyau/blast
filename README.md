@@ -47,7 +47,7 @@ Production-ready theme specially designed for Business, Marketing, SaaS and Star
 
 Before you start, make sure to create a `.env` file in the root of your project and add the following environment variables:
 
-```
+```dotenv
 FORM_ENDPOINT=<your-form-endpoint> ①
 TURNSTILE_SITEKEY=<your-sitekey> ②
 GOOGLE_SITE_VERIFICATION=<your-verification-token> ③
@@ -73,6 +73,20 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro -- --help` | Get help using the Astro CLI                      |
 | `npm run format`          | Format source code with Prettier                  |
 | `npm run release`         | Bump version, update changelog and tag release    |
+
+## <img src="public/logo.svg" width="24" height="24" align="top" /> AI Agent Skills
+
+### Site translation
+
+You can ask an AI agent to translate the site into the language of your choice using the
+repository’s [translation skill](.agents/skills/translate-site/SKILL.md).
+Have a fluent speaker review the result.
+
+For example:
+
+```text
+Translate this site into Spanish using the translate-site skill.
+```
 
 ## <img src="public/logo.svg" width="24" height="24" align="top" /> Project Structure
 
