@@ -12,7 +12,7 @@
     "build": "astro check && astro build",
     "postbuild": "node src/utils/update-csp-hashes.ts",
     "preview": "astro preview",
-    "test": "vitest",
+    "test": "vitest run",
     "test:coverage": "vitest run --coverage",
     "astro": "astro",
     "format": "prettier . --write",
