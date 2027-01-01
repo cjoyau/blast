@@ -9,7 +9,7 @@ Production-ready theme specially designed for Business, Marketing, SaaS and Star
 [![Tailwind](https://img.shields.io/badge/Tailwind-4.x-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![Node](https://img.shields.io/badge/Node-22.23.4%2B-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org)
 
-![Blast theme image](public/blast.webp)
+[![Blast](public/blast.webp)](https://cjoyau.github.io/blast/)
 
 ## <img src="public/logo.svg" width="24" height="24" align="top" /> Key Features
 
