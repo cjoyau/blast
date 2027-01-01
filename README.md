@@ -24,7 +24,7 @@ Production-ready theme specially designed for Business, Marketing, SaaS and Star
 - Super Lightweight
 - Client Router
 - Content Collections
-- **Blog** with MarkDown and Prism syntax highlighting
+- **Blog** with Markdown and Prism syntax highlighting
 - **Static site generation** (SSG) optimized
 - **Content Security Policy** (CSP) enabled by default
 - **Automatic sha256 hashing** of inline scripts and styles
@@ -124,7 +124,7 @@ Inside the project, you’ll see the following folders and files:
 2. Any processed assets (images, svgs, …)
 3. Remix icons used as SVG components.
 4. Reusable Astro components used to build pages.
-5. MarkDown content collections (multilingual blog, …)
+5. Markdown content collections (multilingual blog, …)
 6. Internationalization files that contain the translations of the textual content of the site.
 7. Astro components that define the UI structure shared by one or more pages.
 8. Astro components used to create new pages on your site. Each page is exposed as a route based on its file name.

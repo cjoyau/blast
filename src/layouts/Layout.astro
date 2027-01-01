@@ -12,11 +12,9 @@ interface Props {
   description: string;
   title: string;
   noindex?: boolean;
-  nextLocaleUrl?: string;
-  alternateUrls?: Record<string, string>;
 }
 
-const { description, title, noindex, nextLocaleUrl, alternateUrls } = Astro.props;
+const { description, title, noindex } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const labels = getLabels(Astro.currentLocale, 'layoutHeader');
 const currentLocale = Astro.currentLocale || defaultLocale;
@@ -50,14 +48,10 @@ const pageTitle = `${title} · ${labels.companyName}`;
     <link
       rel="alternate"
       hreflang="x-default"
-      href={new URL(alternateUrls?.[defaultLocale] || getRelativeLocaleUrl(defaultLocale, relativePath), Astro.site)}
+      href={new URL(getRelativeLocaleUrl(defaultLocale, relativePath), Astro.site)}
     />
     {locales.map((lang) => (
-      <link
-        rel="alternate"
-        hreflang={lang}
-        href={new URL(alternateUrls?.[lang] || getRelativeLocaleUrl(lang, relativePath), Astro.site)}
-      />
+      <link rel="alternate" hreflang={lang} href={new URL(getRelativeLocaleUrl(lang, relativePath), Astro.site)} />
     ))}
     <meta name="generator" content={Astro.generator} />
     {noindex && <meta name="robots" content="noindex" />}
@@ -78,7 +72,7 @@ const pageTitle = `${title} · ${labels.companyName}`;
     <a href="#main-content" class="text-link sr-only focus:not-sr-only focus:m-4">
       {labels.skipToContent}
     </a>
-    <Header nextLocaleUrl={nextLocaleUrl} />
+    <Header />
     <main id="main-content">
       <slot />
     </main>

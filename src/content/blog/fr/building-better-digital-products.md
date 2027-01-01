@@ -4,12 +4,11 @@ description: 'Un cadre pratique pour transformer une idée prometteuse en produi
 pubDate: 2026-11-18
 author: 'Équipe Blast'
 category: 'Produit'
-translationKey: 'better-digital-products'
 ---
 
 Les meilleurs produits numériques commencent par un problème utilisateur clairement identifié, pas par une technologie préférée. Une fonctionnalité peut être soignée tout en apportant peu de valeur : la première étape consiste donc à comprendre ce que les gens cherchent à accomplir.
 
-![Un parcours reliant un problème utilisateur à un produit utile et à un résultat mesurable](./parcours-produit.svg)
+![Un parcours reliant un problème utilisateur à un produit utile et à un résultat mesurable](./product-workflow.svg)
 
 ## Commencer par un objectif précis
 

@@ -39,12 +39,12 @@ Create the locale directories under `src/content/blog/<code>` and `src/content/r
 For every English blog post:
 
 - Translate frontmatter `title`, `description`, `author`, and `category`.
-- Preserve `pubDate` and `translationKey` exactly.
-- Use a natural localized slug.
+- Preserve `pubDate` exactly.
+- Keep the English filename as the canonical slug and use the same filename in every locale.
 - Translate headings, prose, image alt text, and explanatory comments in code fences.
 - Preserve code syntax, identifiers, string literals, URLs, and fenced-language markers.
 - Preserve the document structure and relative links.
-- If a post references a local SVG or another image, copy it into the target locale and translate visible text. Update the relative image path to the localized asset. If the asset contains no translatable text, copy it unchanged.
+- If a post references a local SVG or another image, copy it into the target locale and translate visible text. Keep the English asset filename and reference that same filename from the localized post. If the asset contains no translatable text, copy it unchanged.
 
 For every English regulatory page:
 
@@ -52,7 +52,7 @@ For every English regulatory page:
 - Preserve the document structure, placeholders, links, link targets, Markdown emphasis, and `<br />`.
 - Translate link labels, but keep link destinations unchanged.
 
-Use the existing French localized filenames and asset naming as the example, while choosing natural names in the target language.
+Use the English filename for each localized blog post and for every blog asset referenced by it.
 
 ## Update tests
 
@@ -90,7 +90,7 @@ The locale is discovered automatically from `src/i18n/translations/*.ts`; do not
 4. Review `git diff` and confirm:
    - every English UI key has a target translation;
    - every English blog and regulatory document has a target counterpart;
-   - `translationKey` values match across locales;
+   - localized blog filenames match the English filename;
    - array lengths and item order match;
    - links, code fences, identifiers, URLs, and placeholders are unchanged;
    - localized assets are referenced from the matching translated document;
