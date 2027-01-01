@@ -4,7 +4,6 @@ description: 'Comment la clarté, la cohérence et des choix par défaut réflé
 pubDate: 2026-11-06
 author: 'Équipe Blast'
 category: 'Conception'
-translationKey: 'designing-for-trust'
 ---
 
 La confiance est rarement créée par un seul détail visuel. Elle se construit grâce à un langage cohérent, des interactions prévisibles et un site qui fournit les informations nécessaires avant toute demande d’action.

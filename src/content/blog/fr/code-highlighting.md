@@ -4,7 +4,6 @@ description: 'Une référence visuelle pour la coloration syntaxique Prism et le
 pubDate: 2026-12-04
 author: 'Équipe Blast'
 category: 'Développement'
-translationKey: 'code-highlighting'
 ---
 
 La coloration syntaxique facilite la lecture du code en distinguant visuellement les mots-clés, les types, les chaînes, les commentaires et les autres constructions du langage. Cette référence utilise TypeScript pour vérifier que le thème Prism donne à chaque catégorie de tokens une apparence claire et cohérente.

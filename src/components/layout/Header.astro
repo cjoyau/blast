@@ -7,11 +7,6 @@ import SunIcon from '@assets/icons/sun-line.svg';
 import { getRelativeLocaleUrl } from 'astro:i18n';
 import { getLabels, defaultLocale, getNextLocale, getRelativePath } from '@i18n/utils';
 
-interface Props {
-  nextLocaleUrl?: string;
-}
-
-const { nextLocaleUrl } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const labels = getLabels(Astro.currentLocale, 'layoutHeader');
 const currentLocale = Astro.currentLocale || defaultLocale;
@@ -66,7 +61,7 @@ const links = [
     <div class="-mr-2 flex items-center space-x-2 sm:space-x-3">
       <!-- Language switch -->
       <a
-        href={nextLocaleUrl || getRelativeLocaleUrl(nextLocale, relativePath)}
+        href={getRelativeLocaleUrl(nextLocale, relativePath)}
         class="header-action font-medium"
         x-data
         @click={`$store.language.setLang('${nextLocale}')`}

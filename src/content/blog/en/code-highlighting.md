@@ -4,7 +4,6 @@ description: 'A visual reference for Prism syntax highlighting and TypeScript to
 pubDate: 2026-12-04
 author: 'Blast Team'
 category: 'Development'
-translationKey: 'code-highlighting'
 ---
 
 Syntax highlighting makes code easier to scan by visually separating keywords, types, strings, comments and other language constructs. This reference uses TypeScript to check that the Prism theme gives every token category a clear and consistent treatment.

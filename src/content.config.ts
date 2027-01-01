@@ -10,7 +10,6 @@ const blog = defineCollection({
     pubDate: z.coerce.date(),
     author: z.string(),
     category: z.string(),
-    translationKey: z.string(),
   }),
 });
 
