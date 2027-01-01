@@ -74,13 +74,14 @@ All commands are run from the root of the project, from a terminal:
 | `npm run format`          | Format source code with Prettier                  |
 | `npm run release`         | Bump version, update changelog and tag release    |
 
-## <img src="public/logo.svg" width="24" height="24" align="top" /> AI Agent Skills
+## <img src="public/logo.svg" width="24" height="24" align="top" /> Agent Skills
 
 ### Site translation
 
 You can ask an AI agent to translate the site into the language of your choice using the
 repository’s [translation skill](.agents/skills/translate-site/SKILL.md).
 Have a fluent speaker review the result.
+RTL languages have not been tested.
 
 For example:
 
