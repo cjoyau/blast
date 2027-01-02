@@ -4,8 +4,8 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
-      day: 'monday'
-      time: '04:00'
+      day: 'sunday'
+      time: '20:00'
     labels:
       - 'dependencies'
       - 'github_actions'
@@ -19,8 +19,8 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
-      day: 'monday'
-      time: '04:00'
+      day: 'sunday'
+      time: '20:00'
     labels:
       - 'dependencies'
       - 'javascript'
